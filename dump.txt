@@ -4,7 +4,6 @@
 bytecode.pointer 0x18
 bytecode.size 0x28
 bytecode.capacity 0x30
-bytecode.cache_key 0x0
 
 [DATAMODEL]
 datamodel.place_id 0x1a0
@@ -12,22 +11,13 @@ datamodel.game_id 0x198
 datamodel.workspace 0x358
 
 [FAKEDATAMODEL]
-fakedatamodel.pointer 0x8e16368
+fakedatamodel.pointer 0x8f87688
 fakedatamodel.real_data_model 0x1f8
-
-[HUMANOID]
-humanoid.max_slope_angle 0x1a4
-humanoid.max_health 0x1a0
-humanoid.health 0x184
-humanoid.jump_power 0x19c
-humanoid.hip_height 0x188
-humanoid.walkspeed 0x1c8
 
 [INSTANCE]
 instance.name_container 0x68
-instance.name 0x0
 instance.class_descriptor 0x18
-instance.class_name 0x8
+instance.class_name 0x28
 instance.children_start 0x70
 instance.children_end 0x8
 instance.child_stride 0x10
@@ -49,7 +39,7 @@ modulescript.is_core_script 0x130
 player.local_player 0x118
 
 [SCRIPTCONTEXT]
-scriptcontext.require_bypass 0xbc4
+scriptcontext.require_bypass 0xa30
 
 [TASKSCHEDULER]
-taskscheduler.target_fps 0x8104130
+taskscheduler.target_fps 0x8284268
